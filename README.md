@@ -21,6 +21,6 @@
 
 本地目录：`C:\Users\lenovo\.codex\daily-papers`。
 
-GitHub 仓库链接待用户提供。配置 `origin` 后，每次任务将先同步远端去重历史，再生成日报并提交推送。上传失败时保留本地结果，后续继续重试，避免重新推荐已在本地日报中出现的论文。
+GitHub 仓库：[ddddoki/EHR-Medllm-daily-papers](https://github.com/ddddoki/EHR-Medllm-daily-papers)，归档分支为 `main`。每次任务将先同步远端去重历史，再生成日报并提交推送。上传失败时保留本地结果，后续继续重试，避免重新推荐已在本地日报中出现的论文。
 
 发布脚本：`scripts/publish.ps1`。它仅提交已审阅的日报、历史、配置、索引和发布脚本；不强制推送、不自动覆盖远端冲突。可用 `-DryRun` 检查拟发布文件。

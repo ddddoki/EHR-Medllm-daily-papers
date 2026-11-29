@@ -8,5 +8,7 @@
   "max_detailed_papers": 5,
   "max_brief_papers": 5,
   "history_file": "history.json",
-  "repository_status": "awaiting_user_repository_url"
+  "repository_status": "configured",
+  "repository_url": "https://github.com/ddddoki/EHR-Medllm-daily-papers",
+  "branch": "main"
 }
