@@ -1,0 +1,12 @@
+{
+  "timezone": "Asia/Shanghai",
+  "daily_time": "09:00",
+  "language": "zh-CN",
+  "topics": ["EHR", "medical large language models"],
+  "prioritize_intersection": true,
+  "lookback_days": 3,
+  "max_detailed_papers": 5,
+  "max_brief_papers": 5,
+  "history_file": "history.json",
+  "repository_status": "awaiting_user_repository_url"
+}

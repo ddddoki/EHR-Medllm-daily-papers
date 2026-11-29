@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "papers": [
+    {
+      "arxiv_id": "2611.33788",
+      "title": "InterGenEHR$^+$: An Interactive Framework for Natural Language-Conditioned Generation of Longitudinal Patient Trajectories",
+      "recommended_on": "2026-11-29",
+      "digest": "2026-11-29.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2611.33788"
+    },
+    {
+      "arxiv_id": "2611.33012",
+      "title": "Can LLM Judges Catch Unsafe Clinical Actions? A Fault-Injection Study",
+      "recommended_on": "2026-11-29",
+      "digest": "2026-11-29.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2611.33012"
+    },
+    {
+      "arxiv_id": "2611.31521",
+      "title": "PatientFlowSynth: Evaluating FHIR Agents with Matched Patient Charts",
+      "recommended_on": "2026-11-29",
+      "digest": "2026-11-29.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2611.31521"
+    },
+    {
+      "arxiv_id": "2611.30983",
+      "title": "MedUIGym: Evaluating and Training GUI Agents for Clinical Workflows",
+      "recommended_on": "2026-11-29",
+      "digest": "2026-11-29.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2611.30983"
+    },
+    {
+      "arxiv_id": "2611.30507",
+      "title": "When Does Continual Pre-Training Help? An Empirical Study of Decoupled Knowledge and Generation Trajectories in Clinical LLMs",
+      "recommended_on": "2026-11-29",
+      "digest": "2026-11-29.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2611.30507"
+    },
+    {
+      "arxiv_id": "2611.34258",
+      "title": "Train-Only-Constrained LM for Synthetic Clinical Trajectories: Leak-Safe Calibration and Auditable Dynamics",
+      "recommended_on": "2026-11-29",
+      "digest": "2026-11-29.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2611.34258"
+    },
+    {
+      "arxiv_id": "2611.34250",
+      "title": "MedSkill-E$^{2}$: Evaluating and Evolving Skills for Medical Agents",
+      "recommended_on": "2026-11-29",
+      "digest": "2026-11-29.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2611.34250"
+    },
+    {
+      "arxiv_id": "2611.34575",
+      "title": "Sage-Med: Scaling Medical Multimodal Intelligence",
+      "recommended_on": "2026-11-29",
+      "digest": "2026-11-29.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2611.34575"
+    },
+    {
+      "arxiv_id": "2611.34427",
+      "title": "Mitigating Hallucinations in Medical Question Answering on ESC Cardiology Guidelines: Evaluation and Retrieval Optimization",
+      "recommended_on": "2026-11-29",
+      "digest": "2026-11-29.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2611.34427"
+    },
+    {
+      "arxiv_id": "2611.34539",
+      "title": "EPPC-CARE: Staged Hierarchical Annotation of Communication Behaviors in Secure Patient-Provider Messages",
+      "recommended_on": "2026-11-29",
+      "digest": "2026-11-29.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2611.34539"
+    }
+  ]
+}

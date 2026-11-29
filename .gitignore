@@ -1,0 +1,8 @@
+# Search response caches stay local; publish curated reports and deduplication state.
+*-expanded.json
+*-latest.json
+*-window.json
+*.tmp
+.env
+.env.*
+__pycache__/
