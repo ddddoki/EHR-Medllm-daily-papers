@@ -80,6 +80,78 @@
       "digest": "2026-11-29.md",
       "evidence_level": "abstract",
       "url": "https://arxiv.org/abs/2611.34539"
+    },
+    {
+      "arxiv_id": "2611.37906",
+      "title": "A Proactive Longitudinal Clinical Agent for ICU Monitoring",
+      "recommended_on": "2026-11-30",
+      "digest": "2026-11-30.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2611.37906"
+    },
+    {
+      "arxiv_id": "2611.37309",
+      "title": "MERLIN-DDx: Learning Clinical Diagnostic Reasoning from Reference-Filtered Traces",
+      "recommended_on": "2026-11-30",
+      "digest": "2026-11-30.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2611.37309"
+    },
+    {
+      "arxiv_id": "2611.37363",
+      "title": "Value-grounded schema-graph reasoning for auditable Text-to-SQL in electronic medical records",
+      "recommended_on": "2026-11-30",
+      "digest": "2026-11-30.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2611.37363"
+    },
+    {
+      "arxiv_id": "2611.37749",
+      "title": "Learning Patient Representations from Partial Observations through Reconstruction and Latent Prediction",
+      "recommended_on": "2026-11-30",
+      "digest": "2026-11-30.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2611.37749"
+    },
+    {
+      "arxiv_id": "2611.37274",
+      "title": "Intern-Med: Step-Level Credit Assignment for Medical Reasoning",
+      "recommended_on": "2026-11-30",
+      "digest": "2026-11-30.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2611.37274"
+    },
+    {
+      "arxiv_id": "2611.37877",
+      "title": "EchoMERIT: Unifying Clinical Experience, Tool Correction, and Deterministic Verification for Echocardiography Agents",
+      "recommended_on": "2026-11-30",
+      "digest": "2026-11-30.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2611.37877"
+    },
+    {
+      "arxiv_id": "2611.37125",
+      "title": "EvidenceAgentBench: rubric-scored evaluation of LLM agents on clinical evidence synthesis",
+      "recommended_on": "2026-11-30",
+      "digest": "2026-11-30.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2611.37125"
+    },
+    {
+      "arxiv_id": "2611.37235",
+      "title": "VESTIGE: What De-identification Leaves Behind in Multilingual Healthcare Communication",
+      "recommended_on": "2026-11-30",
+      "digest": "2026-11-30.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2611.37235"
+    },
+    {
+      "arxiv_id": "2611.37284",
+      "title": "Evaluating Retrieval-Augmented Large Language Models for Causal Discovery in Cerebral Palsy",
+      "recommended_on": "2026-11-30",
+      "digest": "2026-11-30.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2611.37284"
     }
   ]
 }
