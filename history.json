@@ -152,6 +152,86 @@
       "digest": "2026-11-30.md",
       "evidence_level": "abstract",
       "url": "https://arxiv.org/abs/2611.37284"
+    },
+    {
+      "arxiv_id": "2611.39583",
+      "title": "A Health Trajectory Model with Language-Informed Data Assimilation",
+      "recommended_on": "2026-12-01",
+      "digest": "2026-12-01.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2611.39583"
+    },
+    {
+      "arxiv_id": "2611.39842",
+      "title": "Osler: Open Medical Decision Models and MedDecide-Bench",
+      "recommended_on": "2026-12-01",
+      "digest": "2026-12-01.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2611.39842"
+    },
+    {
+      "arxiv_id": "2611.41419",
+      "title": "EHR Representation Learning with Multi-Granularity Cauchy-Schwarz Contrastive Learning",
+      "recommended_on": "2026-12-01",
+      "digest": "2026-12-01.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2611.41419"
+    },
+    {
+      "arxiv_id": "2611.40221",
+      "title": "PedsFM: Learning Pediatric Trajectories at Native Physiological Resolution with a Hybrid Discrete-Continuous Architecture",
+      "recommended_on": "2026-12-01",
+      "digest": "2026-12-01.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2611.40221"
+    },
+    {
+      "arxiv_id": "2611.40960",
+      "title": "LACE: LLM-Anchored Compact Experts for Irregular Time-Series Forecasting",
+      "recommended_on": "2026-12-01",
+      "digest": "2026-12-01.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2611.40960"
+    },
+    {
+      "arxiv_id": "2611.40072",
+      "title": "TableLoop: Tabularizing Multimodal Data via Rubric Evolution",
+      "recommended_on": "2026-12-01",
+      "digest": "2026-12-01.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2611.40072"
+    },
+    {
+      "arxiv_id": "2611.38796",
+      "title": "TeleMedBench: Evaluating Clinical Agents in Interactive Online Consultations",
+      "recommended_on": "2026-12-01",
+      "digest": "2026-12-01.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2611.38796"
+    },
+    {
+      "arxiv_id": "2611.40996",
+      "title": "Can the Audit Trail Be Trusted? Testing Clinical Governance Requirements in a Contained Multi-Agent LLM Pipeline",
+      "recommended_on": "2026-12-01",
+      "digest": "2026-12-01.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2611.40996"
+    },
+    {
+      "arxiv_id": "2611.40339",
+      "title": "Radiological Report Generation as Grounded Set Prediction",
+      "recommended_on": "2026-12-01",
+      "digest": "2026-12-01.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2611.40339"
+    },
+    {
+      "arxiv_id": "2611.39970",
+      "title": "The Beyond Transcription Challenge: End-to-End Long Clinical Audio Summarization",
+      "recommended_on": "2026-12-01",
+      "digest": "2026-12-01.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2611.39970"
     }
   ]
 }
