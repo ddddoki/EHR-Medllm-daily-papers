@@ -232,6 +232,38 @@
       "digest": "2026-12-01.md",
       "evidence_level": "abstract",
       "url": "https://arxiv.org/abs/2611.39970"
+    },
+    {
+      "arxiv_id": "2612.01795",
+      "title": "Poetics: A Unified Training Framework for Generative Patient Models",
+      "recommended_on": "2026-12-02",
+      "digest": "2026-12-02.md",
+      "evidence_level": "full_text",
+      "url": "https://arxiv.org/abs/2612.01795"
+    },
+    {
+      "arxiv_id": "2612.00262",
+      "title": "INTERACT-Med: Clinically Grounded and Controllable Patient Simulation for Medical Agent Evaluation",
+      "recommended_on": "2026-12-02",
+      "digest": "2026-12-02.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2612.00262"
+    },
+    {
+      "arxiv_id": "2612.01897",
+      "title": "SynPath-MAS: Multi-Agent Generation of Patient-Specific Clinical Pathways After Emergency Department Admission",
+      "recommended_on": "2026-12-02",
+      "digest": "2026-12-02.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2612.01897"
+    },
+    {
+      "arxiv_id": "2612.01530",
+      "title": "ContextWorld: Benchmarking In-Context Dynamics Adaptation in Latent World Models",
+      "recommended_on": "2026-12-02",
+      "digest": "2026-12-02.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2612.01530"
     }
   ]
 }
