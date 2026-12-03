@@ -264,6 +264,46 @@
       "digest": "2026-12-02.md",
       "evidence_level": "abstract",
       "url": "https://arxiv.org/abs/2612.01530"
+    },
+    {
+      "arxiv_id": "2612.04199",
+      "title": "Competing Event World Models: Autoregressive Generation Under Interventions on When and What to Do",
+      "recommended_on": "2026-12-03",
+      "digest": "2026-12-03.md",
+      "evidence_level": "full_text",
+      "url": "https://arxiv.org/abs/2612.04199"
+    },
+    {
+      "arxiv_id": "2612.03551",
+      "title": "A privacy-assessed synthetic cohort of longitudinal laboratory and diabetes-clinic histories: generation, fidelity, usefulness and limits",
+      "recommended_on": "2026-12-03",
+      "digest": "2026-12-03.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2612.03551"
+    },
+    {
+      "arxiv_id": "2612.03330",
+      "title": "CareHarness: A Biopsychosocial Clinical Reasoning Harness for Longitudinal Healthcare Agents",
+      "recommended_on": "2026-12-03",
+      "digest": "2026-12-03.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2612.03330"
+    },
+    {
+      "arxiv_id": "2612.03543",
+      "title": "Meta-Learned Test-Time Adaptation of Latent World Models via Counterfactual Supervision",
+      "recommended_on": "2026-12-03",
+      "digest": "2026-12-03.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2612.03543"
+    },
+    {
+      "arxiv_id": "2612.03945",
+      "title": "CALICO: Why Planning Agents Become Overconfident When Composing Heterogeneous World Models",
+      "recommended_on": "2026-12-03",
+      "digest": "2026-12-03.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2612.03945"
     }
   ]
 }
