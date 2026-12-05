@@ -304,6 +304,30 @@
       "digest": "2026-12-03.md",
       "evidence_level": "abstract",
       "url": "https://arxiv.org/abs/2612.03945"
+    },
+    {
+      "arxiv_id": "2612.05538",
+      "title": "Implementation Variability Makes Sepsis-3 an Inconsistent Measuring Model for Early AI Prediction on Clinical Data",
+      "recommended_on": "2026-12-06",
+      "digest": "2026-12-06.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2612.05538"
+    },
+    {
+      "arxiv_id": "2612.04775",
+      "title": "PsyCogSim: Creating and Evaluating Psychiatry Interview Transcript Generation using Cognitive Model based Synthetic Patient Simulation",
+      "recommended_on": "2026-12-06",
+      "digest": "2026-12-06.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2612.04775"
+    },
+    {
+      "arxiv_id": "2612.04833",
+      "title": "A Generalist World Model of Human Anatomy from Sparse Medical Observations",
+      "recommended_on": "2026-12-06",
+      "digest": "2026-12-06.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2612.04833"
     }
   ]
 }
