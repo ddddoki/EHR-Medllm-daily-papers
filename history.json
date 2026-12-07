@@ -328,6 +328,38 @@
       "digest": "2026-12-06.md",
       "evidence_level": "abstract",
       "url": "https://arxiv.org/abs/2612.04833"
+    },
+    {
+      "arxiv_id": "2612.07580",
+      "title": "Detection Is Free, Diagnosis Is Not: Externally Validated Failure Characterization for Latent World Models",
+      "recommended_on": "2026-12-07",
+      "digest": "2026-12-07.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2612.07580"
+    },
+    {
+      "arxiv_id": "2612.07837",
+      "title": "Beyond Pixels: Grounding Video World Models with State-Centric Information",
+      "recommended_on": "2026-12-07",
+      "digest": "2026-12-07.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2612.07837"
+    },
+    {
+      "arxiv_id": "2612.07779",
+      "title": "Invariance Is Not Enough: Action-Grounding for Distractor-Robust Planning with JEPA World Models",
+      "recommended_on": "2026-12-07",
+      "digest": "2026-12-07.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2612.07779"
+    },
+    {
+      "arxiv_id": "2612.07358",
+      "title": "ExAbs-JEPA: Learning Execution-Aware Abstractions for Hierarchical World Models",
+      "recommended_on": "2026-12-07",
+      "digest": "2026-12-07.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2612.07358"
     }
   ]
 }
