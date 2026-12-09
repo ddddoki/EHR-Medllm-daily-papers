@@ -360,6 +360,46 @@
       "digest": "2026-12-07.md",
       "evidence_level": "abstract",
       "url": "https://arxiv.org/abs/2612.07358"
+    },
+    {
+      "arxiv_id": "2612.12583",
+      "title": "PatientLM: Controllable Patient Simulation for Interactive Medical Evaluation and Training",
+      "recommended_on": "2026-12-09",
+      "digest": "2026-12-09.md",
+      "evidence_level": "full_text",
+      "url": "https://arxiv.org/abs/2612.12583"
+    },
+    {
+      "arxiv_id": "2612.12747",
+      "title": "AI-Moderated Patient Interviews at Scale: A New Methodology for Real-World Evidence",
+      "recommended_on": "2026-12-09",
+      "digest": "2026-12-09.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2612.12747"
+    },
+    {
+      "arxiv_id": "2612.11970",
+      "title": "One Touch, Two Futures: Counterfactual Evaluation and Calibration for Contact World Models",
+      "recommended_on": "2026-12-09",
+      "digest": "2026-12-09.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2612.11970"
+    },
+    {
+      "arxiv_id": "2612.11851",
+      "title": "WorldTruth: Benchmarking Failure Fidelity in Robotic World Models",
+      "recommended_on": "2026-12-09",
+      "digest": "2026-12-09.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2612.11851"
+    },
+    {
+      "arxiv_id": "2612.13504",
+      "title": "What Memory Do World Models Need?",
+      "recommended_on": "2026-12-09",
+      "digest": "2026-12-09.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2612.13504"
     }
   ]
 }
