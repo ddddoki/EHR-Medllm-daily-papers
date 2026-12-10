@@ -400,6 +400,46 @@
       "digest": "2026-12-09.md",
       "evidence_level": "abstract",
       "url": "https://arxiv.org/abs/2612.13504"
+    },
+    {
+      "arxiv_id": "2612.11579",
+      "title": "Reusable self-supervised multimodal foundation model for clinical prediction across hospital decision points",
+      "recommended_on": "2026-12-10",
+      "digest": "2026-12-10.md",
+      "evidence_level": "full_text",
+      "url": "https://arxiv.org/abs/2612.11579"
+    },
+    {
+      "arxiv_id": "2612.15032",
+      "title": "Heterogeneous Dose-Response Surface Estimation via Blockwise Decomposition under Limited Overlap",
+      "recommended_on": "2026-12-10",
+      "digest": "2026-12-10.md",
+      "evidence_level": "full_text",
+      "url": "https://arxiv.org/abs/2612.15032"
+    },
+    {
+      "arxiv_id": "2612.11367",
+      "title": "Realistic but Not Reactive? Decomposing How Learned World Models Predict the Effects of an Agent's Actions on Other Actors",
+      "recommended_on": "2026-12-10",
+      "digest": "2026-12-10.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2612.11367"
+    },
+    {
+      "arxiv_id": "2612.15199",
+      "title": "DejaWorld: Scaling Action-Conditioned World Models through In-Context Dynamics Grounding",
+      "recommended_on": "2026-12-10",
+      "digest": "2026-12-10.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2612.15199"
+    },
+    {
+      "arxiv_id": "2612.15021",
+      "title": "LesionTrace: A Weakly-Supervised Lesion-Grounded Change Detection for Disease Activity Monitoring in Longitudinal Retinal Imaging",
+      "recommended_on": "2026-12-10",
+      "digest": "2026-12-10.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2612.15021"
     }
   ]
 }
