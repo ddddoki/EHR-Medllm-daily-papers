@@ -440,6 +440,46 @@
       "digest": "2026-12-10.md",
       "evidence_level": "abstract",
       "url": "https://arxiv.org/abs/2612.15021"
+    },
+    {
+      "arxiv_id": "2612.16769",
+      "title": "Growing Old in Latent Space: Auditing Condition-Specific Reliance on Age in Emergency Triage with VAE-LLM Counterfactuals",
+      "recommended_on": "2026-12-11",
+      "digest": "2026-12-11.md",
+      "evidence_level": "full_text",
+      "url": "https://arxiv.org/abs/2612.16769"
+    },
+    {
+      "arxiv_id": "2612.15781",
+      "title": "Longitudinal Prediction-Powered Inference",
+      "recommended_on": "2026-12-11",
+      "digest": "2026-12-11.md",
+      "evidence_level": "full_text",
+      "url": "https://arxiv.org/abs/2612.15781"
+    },
+    {
+      "arxiv_id": "2612.16129",
+      "title": "Generative Clustering of Irregularly Sampled Time Series with Latent ODEs",
+      "recommended_on": "2026-12-11",
+      "digest": "2026-12-11.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2612.16129"
+    },
+    {
+      "arxiv_id": "2612.16298",
+      "title": "Your OOD Monitor Has Seen These Patients: Group Overlap Miscalibrates Deployment Monitors in Medical Imaging",
+      "recommended_on": "2026-12-11",
+      "digest": "2026-12-11.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2612.16298"
+    },
+    {
+      "arxiv_id": "2612.16033",
+      "title": "The Answer Lies Within: Inferring Hidden Physics from a World Model's Own Jacobian",
+      "recommended_on": "2026-12-11",
+      "digest": "2026-12-11.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2612.16033"
     }
   ]
 }
