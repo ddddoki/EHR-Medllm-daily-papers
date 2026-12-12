@@ -480,6 +480,38 @@
       "digest": "2026-12-11.md",
       "evidence_level": "abstract",
       "url": "https://arxiv.org/abs/2612.16033"
+    },
+    {
+      "arxiv_id": "2612.16195",
+      "title": "Differentiable renewal networks for learning interpretable non-Markovian dynamics",
+      "recommended_on": "2026-12-12",
+      "digest": "2026-12-12.md",
+      "evidence_level": "full_text",
+      "url": "https://arxiv.org/abs/2612.16195"
+    },
+    {
+      "arxiv_id": "2612.15281",
+      "title": "Bayesian Model Selection for Nonhomogeneous Hidden Semi-Markov Models with a Random Number of Regimes",
+      "recommended_on": "2026-12-12",
+      "digest": "2026-12-12.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2612.15281"
+    },
+    {
+      "arxiv_id": "2612.17284",
+      "title": "Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead",
+      "recommended_on": "2026-12-12",
+      "digest": "2026-12-12.md",
+      "evidence_level": "full_text",
+      "url": "https://arxiv.org/abs/2612.17284"
+    },
+    {
+      "arxiv_id": "2612.16972",
+      "title": "Think Like Doctor Strange: Marginalizing over Imagined Futures in Latent World-Action Models",
+      "recommended_on": "2026-12-12",
+      "digest": "2026-12-12.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2612.16972"
     }
   ]
 }
