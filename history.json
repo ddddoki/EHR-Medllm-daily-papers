@@ -512,6 +512,30 @@
       "digest": "2026-12-12.md",
       "evidence_level": "abstract",
       "url": "https://arxiv.org/abs/2612.16972"
+    },
+    {
+      "arxiv_id": "2612.17195",
+      "title": "Model-Based Reinforcement Learning Through Hybrid Transitions",
+      "recommended_on": "2026-12-13",
+      "digest": "2026-12-13.md",
+      "evidence_level": "full_text",
+      "url": "https://arxiv.org/abs/2612.17195"
+    },
+    {
+      "arxiv_id": "2612.16738",
+      "title": "When Good Plans Rank Low: A Geometry-Guided Planner for Visual World Models",
+      "recommended_on": "2026-12-13",
+      "digest": "2026-12-13.md",
+      "evidence_level": "full_text",
+      "url": "https://arxiv.org/abs/2612.16738"
+    },
+    {
+      "arxiv_id": "2612.17052",
+      "title": "Diagnose Before You Distill: Few-Step World-Action Models Without Training",
+      "recommended_on": "2026-12-13",
+      "digest": "2026-12-13.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2612.17052"
     }
   ]
 }
