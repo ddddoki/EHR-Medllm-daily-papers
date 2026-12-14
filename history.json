@@ -536,6 +536,30 @@
       "digest": "2026-12-13.md",
       "evidence_level": "abstract",
       "url": "https://arxiv.org/abs/2612.17052"
+    },
+    {
+      "arxiv_id": "2612.18908",
+      "title": "cNODE: A Continuous-Time Neural ODE Transformer for Early Sepsis Prediction",
+      "recommended_on": "2026-12-14",
+      "digest": "2026-12-14.md",
+      "evidence_level": "full_text",
+      "url": "https://arxiv.org/abs/2612.18908"
+    },
+    {
+      "arxiv_id": "2612.18338",
+      "title": "WorldTriage: Typed Evidence Repair for Multimodal World Models",
+      "recommended_on": "2026-12-14",
+      "digest": "2026-12-14.md",
+      "evidence_level": "full_text",
+      "url": "https://arxiv.org/abs/2612.18338"
+    },
+    {
+      "arxiv_id": "2612.18243",
+      "title": "Imagine Beyond, Plan the Next: Future-Context Planning with Latent World Models",
+      "recommended_on": "2026-12-14",
+      "digest": "2026-12-14.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2612.18243"
     }
   ]
 }
