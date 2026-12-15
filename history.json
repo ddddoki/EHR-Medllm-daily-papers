@@ -560,6 +560,46 @@
       "digest": "2026-12-14.md",
       "evidence_level": "abstract",
       "url": "https://arxiv.org/abs/2612.18243"
+    },
+    {
+      "arxiv_id": "2612.22219",
+      "title": "When Can Patient Models Support Virtual Control Arms? A World Model and a Clinical Language Model on 72 Oncology Trials",
+      "recommended_on": "2026-12-15",
+      "digest": "2026-12-15.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2612.22219"
+    },
+    {
+      "arxiv_id": "2612.20196",
+      "title": "Multi-Resolution Generation of Electronic Health Records",
+      "recommended_on": "2026-12-15",
+      "digest": "2026-12-15.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2612.20196"
+    },
+    {
+      "arxiv_id": "2612.22100",
+      "title": "Covariate support weights for personalised synthetic controls: down-weighting extrapolated counterfactual predictions",
+      "recommended_on": "2026-12-15",
+      "digest": "2026-12-15.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2612.22100"
+    },
+    {
+      "arxiv_id": "2612.22478",
+      "title": "RxMAS: An Evidence-Driven Multi-Agent System for Traceable Medication Recommendation",
+      "recommended_on": "2026-12-15",
+      "digest": "2026-12-15.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2612.22478"
+    },
+    {
+      "arxiv_id": "2612.20006",
+      "title": "CHIEF: Cost-Efficient Hybrid Text-to-Query Execution-in-the-loop Framework over EHR Tables and Clinical Notes",
+      "recommended_on": "2026-12-15",
+      "digest": "2026-12-15.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2612.20006"
     }
   ]
 }
