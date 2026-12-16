@@ -600,6 +600,46 @@
       "digest": "2026-12-15.md",
       "evidence_level": "abstract",
       "url": "https://arxiv.org/abs/2612.20006"
+    },
+    {
+      "arxiv_id": "2612.23428",
+      "title": "Agentic AI for Real-World Evidence-Driven Eligibility Optimization in Clinical Trials",
+      "recommended_on": "2026-12-16",
+      "digest": "2026-12-16.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2612.23428"
+    },
+    {
+      "arxiv_id": "2612.23371",
+      "title": "Rollout or Routine? A Frozen V-JEPA Predictor versus Workflow Priors for Surgical Step Anticipation",
+      "recommended_on": "2026-12-16",
+      "digest": "2026-12-16.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2612.23371"
+    },
+    {
+      "arxiv_id": "2612.24370",
+      "title": "AstroWM: Recursive World Modeling for Astronomical Transient Forecasting",
+      "recommended_on": "2026-12-16",
+      "digest": "2026-12-16.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2612.24370"
+    },
+    {
+      "arxiv_id": "2612.24101",
+      "title": "Reverse-Verify-then-Forward: Building Optimal Synthetic Data for Training Small Language Models on Incremental Clinical Note Generation",
+      "recommended_on": "2026-12-16",
+      "digest": "2026-12-16.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2612.24101"
+    },
+    {
+      "arxiv_id": "2612.24269",
+      "title": "Dream Exploitation in World-Model Controllers: A Controlled Study of Recurrent and Continuous-Time Memories on CarRacing",
+      "recommended_on": "2026-12-16",
+      "digest": "2026-12-16.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2612.24269"
     }
   ]
 }
