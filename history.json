@@ -640,6 +640,46 @@
       "digest": "2026-12-16.md",
       "evidence_level": "abstract",
       "url": "https://arxiv.org/abs/2612.24269"
+    },
+    {
+      "arxiv_id": "2612.26808",
+      "title": "Towards a medical world model: architecture, roadmap and endgame",
+      "recommended_on": "2026-12-17",
+      "digest": "2026-12-17.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2612.26808"
+    },
+    {
+      "arxiv_id": "2612.26681",
+      "title": "Context as Action: Composable Language Interventions for Time-Series World Models",
+      "recommended_on": "2026-12-17",
+      "digest": "2026-12-17.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2612.26681"
+    },
+    {
+      "arxiv_id": "2612.25474",
+      "title": "Improving Counterfactual Action Faithfulness for Surgical World Models",
+      "recommended_on": "2026-12-17",
+      "digest": "2026-12-17.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2612.25474"
+    },
+    {
+      "arxiv_id": "2612.26783",
+      "title": "N-of-1 Surrogacy: Evaluating and Learning Surrogate Maps for Individual-level Treatment Decisions",
+      "recommended_on": "2026-12-17",
+      "digest": "2026-12-17.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2612.26783"
+    },
+    {
+      "arxiv_id": "2612.26425",
+      "title": "Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators",
+      "recommended_on": "2026-12-17",
+      "digest": "2026-12-17.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2612.26425"
     }
   ]
 }
