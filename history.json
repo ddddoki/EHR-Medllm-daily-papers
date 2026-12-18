@@ -680,6 +680,46 @@
       "digest": "2026-12-17.md",
       "evidence_level": "abstract",
       "url": "https://arxiv.org/abs/2612.26425"
+    },
+    {
+      "arxiv_id": "2612.27897",
+      "title": "SuperDose: Sample-Efficient Treatment Learning Inside a Neural World Model for Mechanistic Physiological Models",
+      "recommended_on": "2026-12-18",
+      "digest": "2026-12-18.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2612.27897"
+    },
+    {
+      "arxiv_id": "2612.27409",
+      "title": "Leveraging Similar Patient Context from Longitudinal EHRs to Enhance LLM Clinical Prediction",
+      "recommended_on": "2026-12-18",
+      "digest": "2026-12-18.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2612.27409"
+    },
+    {
+      "arxiv_id": "2612.29148",
+      "title": "ClinTRACE: Benchmarking Clinical Reasoning as Evidence Accumulates",
+      "recommended_on": "2026-12-18",
+      "digest": "2026-12-18.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2612.29148"
+    },
+    {
+      "arxiv_id": "2612.28528",
+      "title": "A$^2$-JEPA: From Continuation to Consequences, Learning Action Dynamics in JEPA World Models",
+      "recommended_on": "2026-12-18",
+      "digest": "2026-12-18.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2612.28528"
+    },
+    {
+      "arxiv_id": "2612.27313",
+      "title": "Miro: Predicted Covariates as an Internal Reference for Forecast Revision in Time Series World Models",
+      "recommended_on": "2026-12-18",
+      "digest": "2026-12-18.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2612.27313"
     }
   ]
 }
