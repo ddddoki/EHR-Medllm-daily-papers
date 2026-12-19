@@ -720,6 +720,38 @@
       "digest": "2026-12-18.md",
       "evidence_level": "abstract",
       "url": "https://arxiv.org/abs/2612.27313"
+    },
+    {
+      "arxiv_id": "2612.28628",
+      "title": "TRACE: Temporal Relevance Attribution for Clinical Explanations",
+      "recommended_on": "2026-12-19",
+      "digest": "2026-12-19.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2612.28628"
+    },
+    {
+      "arxiv_id": "2612.28547",
+      "title": "Domain Adaptation in Intraoperative Hypoxemia Prediction Across Institutions and Populations",
+      "recommended_on": "2026-12-19",
+      "digest": "2026-12-19.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2612.28547"
+    },
+    {
+      "arxiv_id": "2612.28941",
+      "title": "LotusTea-Bench: Benchmarking Interaction-Induced State Memory in Video World Models",
+      "recommended_on": "2026-12-19",
+      "digest": "2026-12-19.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2612.28941"
+    },
+    {
+      "arxiv_id": "2612.28582",
+      "title": "Decoupled Latent Dynamics for Reconstruction-Free World Models",
+      "recommended_on": "2026-12-19",
+      "digest": "2026-12-19.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2612.28582"
     }
   ]
 }
