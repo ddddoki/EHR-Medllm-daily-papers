@@ -752,6 +752,30 @@
       "digest": "2026-12-19.md",
       "evidence_level": "abstract",
       "url": "https://arxiv.org/abs/2612.28582"
+    },
+    {
+      "arxiv_id": "2612.29367",
+      "title": "DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies",
+      "recommended_on": "2026-12-20",
+      "digest": "2026-12-20.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2612.29367"
+    },
+    {
+      "arxiv_id": "2612.28750",
+      "title": "When Do Pathwise Policy Gradients Beat REINFORCE? Smoothing and Support in World Models and Simulators",
+      "recommended_on": "2026-12-20",
+      "digest": "2026-12-20.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2612.28750"
+    },
+    {
+      "arxiv_id": "2612.28519",
+      "title": "CoWM: Budget-Adaptive Latent Planning with Action-Coherent World Model",
+      "recommended_on": "2026-12-20",
+      "digest": "2026-12-20.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2612.28519"
     }
   ]
 }
