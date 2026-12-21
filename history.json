@@ -776,6 +776,38 @@
       "digest": "2026-12-20.md",
       "evidence_level": "abstract",
       "url": "https://arxiv.org/abs/2612.28519"
+    },
+    {
+      "arxiv_id": "2612.31082",
+      "title": "Physiological world models need an explicit model of observation",
+      "recommended_on": "2026-12-21",
+      "digest": "2026-12-21.md",
+      "evidence_level": "full_text",
+      "url": "https://arxiv.org/abs/2612.31082"
+    },
+    {
+      "arxiv_id": "2612.30937",
+      "title": "Propagation-Aware Roll-in Training for Long-Horizon World Model Prediction",
+      "recommended_on": "2026-12-21",
+      "digest": "2026-12-21.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2612.30937"
+    },
+    {
+      "arxiv_id": "2612.30832",
+      "title": "Res-JEPA: Residual Prediction for Latent World Modeling",
+      "recommended_on": "2026-12-21",
+      "digest": "2026-12-21.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2612.30832"
+    },
+    {
+      "arxiv_id": "2612.30445",
+      "title": "RIGI-1: Hill-Climbing Medicine",
+      "recommended_on": "2026-12-21",
+      "digest": "2026-12-21.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2612.30445"
     }
   ]
 }
