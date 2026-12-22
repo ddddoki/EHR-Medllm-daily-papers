@@ -808,6 +808,46 @@
       "digest": "2026-12-21.md",
       "evidence_level": "abstract",
       "url": "https://arxiv.org/abs/2612.30445"
+    },
+    {
+      "arxiv_id": "2612.34548",
+      "title": "MedRoAM: Improving Rollout Robustness and Intervention Sensitivity in Medical Language World Models",
+      "recommended_on": "2026-12-22",
+      "digest": "2026-12-22.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2612.34548"
+    },
+    {
+      "arxiv_id": "2612.34020",
+      "title": "EHRDyn: A Benchmark for Offline Reinforcement Learning from EHRs with Complementary Simulators",
+      "recommended_on": "2026-12-22",
+      "digest": "2026-12-22.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2612.34020"
+    },
+    {
+      "arxiv_id": "2612.33778",
+      "title": "MedDriftWM: One-Step Medical World Models via Multi-Positive Drifting for Treatment Planning",
+      "recommended_on": "2026-12-22",
+      "digest": "2026-12-22.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2612.33778"
+    },
+    {
+      "arxiv_id": "2612.32494",
+      "title": "Knowing the Patient Before Treating: ICU Foundation Models Built on Medical History",
+      "recommended_on": "2026-12-22",
+      "digest": "2026-12-22.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2612.32494"
+    },
+    {
+      "arxiv_id": "2612.32973",
+      "title": "Stress testing clinical time-series prediction models under missing data: retained discrimination does not ensure reliable risk probabilities",
+      "recommended_on": "2026-12-22",
+      "digest": "2026-12-22.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2612.32973"
     }
   ]
 }
