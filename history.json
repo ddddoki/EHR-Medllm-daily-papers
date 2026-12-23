@@ -848,6 +848,46 @@
       "digest": "2026-12-22.md",
       "evidence_level": "abstract",
       "url": "https://arxiv.org/abs/2612.32973"
+    },
+    {
+      "arxiv_id": "2612.36031",
+      "title": "GP-JEPA: Learning Distributional World Models under Partial Observability with Gaussian Processes",
+      "recommended_on": "2026-12-23",
+      "digest": "2026-12-23.md",
+      "evidence_level": "full_text",
+      "url": "https://arxiv.org/abs/2612.36031"
+    },
+    {
+      "arxiv_id": "2612.36215",
+      "title": "Federated R-Learner for Heterogeneous Treatment Effect Estimation on Uncensored and Censored Outcomes",
+      "recommended_on": "2026-12-23",
+      "digest": "2026-12-23.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2612.36215"
+    },
+    {
+      "arxiv_id": "2612.36274",
+      "title": "BTS-Flow:Modeling Multimodal Sequences as Heterogeneous Observations of Continuous Latent Dynamics",
+      "recommended_on": "2026-12-23",
+      "digest": "2026-12-23.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2612.36274"
+    },
+    {
+      "arxiv_id": "2612.36436",
+      "title": "State-Readout Decoupling for Latent World Models",
+      "recommended_on": "2026-12-23",
+      "digest": "2026-12-23.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2612.36436"
+    },
+    {
+      "arxiv_id": "2612.35253",
+      "title": "Building comorbidity networks using prevalence-preserving null models: the impact of censoring, low co-occurrences, and EHR datasets",
+      "recommended_on": "2026-12-23",
+      "digest": "2026-12-23.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2612.35253"
     }
   ]
 }
