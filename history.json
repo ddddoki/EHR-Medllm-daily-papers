@@ -888,6 +888,46 @@
       "digest": "2026-12-23.md",
       "evidence_level": "abstract",
       "url": "https://arxiv.org/abs/2612.35253"
+    },
+    {
+      "arxiv_id": "2612.37766",
+      "title": "Do learned ICU treatment policies improve on a uniform rule? An evaluation of 21 analyses in two databases",
+      "recommended_on": "2026-12-24",
+      "digest": "2026-12-24.md",
+      "evidence_level": "full_text",
+      "url": "https://arxiv.org/abs/2612.37766"
+    },
+    {
+      "arxiv_id": "2612.39165",
+      "title": "The wearable as part of the N-of-1 trial: measurement error, feedback and the role of agentic artificial intelligence",
+      "recommended_on": "2026-12-24",
+      "digest": "2026-12-24.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2612.39165"
+    },
+    {
+      "arxiv_id": "2612.38998",
+      "title": "DCC-WM: Demasking Causal Construction for Image-Guided Action Planning in Medical Robotics",
+      "recommended_on": "2026-12-24",
+      "digest": "2026-12-24.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2612.38998"
+    },
+    {
+      "arxiv_id": "2612.39173",
+      "title": "DreamTamer: From Lucky Samples to Reliable Futures in Action Conditioned World Models",
+      "recommended_on": "2026-12-24",
+      "digest": "2026-12-24.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2612.39173"
+    },
+    {
+      "arxiv_id": "2612.37900",
+      "title": "Spectral Latent World Models for Cadence-Flexible Planning",
+      "recommended_on": "2026-12-24",
+      "digest": "2026-12-24.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2612.37900"
     }
   ]
 }
