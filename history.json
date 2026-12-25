@@ -928,6 +928,46 @@
       "digest": "2026-12-24.md",
       "evidence_level": "abstract",
       "url": "https://arxiv.org/abs/2612.37900"
+    },
+    {
+      "arxiv_id": "2612.40207",
+      "title": "Prototype-Grounded World Model for Tooth Alignment with Joint-Embedding Predictive Architecture",
+      "recommended_on": "2026-12-25",
+      "digest": "2026-12-25.md",
+      "evidence_level": "full_text",
+      "url": "https://arxiv.org/abs/2612.40207"
+    },
+    {
+      "arxiv_id": "2612.40628",
+      "title": "Scalable Benchmarking of Large Language Model Errors of Omission in Longitudinal Electronic Health Records",
+      "recommended_on": "2026-12-25",
+      "digest": "2026-12-25.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2612.40628"
+    },
+    {
+      "arxiv_id": "2612.41200",
+      "title": "Text-assisted conformal causal inference for randomized trials with missing outcomes",
+      "recommended_on": "2026-12-25",
+      "digest": "2026-12-25.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2612.41200"
+    },
+    {
+      "arxiv_id": "2612.40732",
+      "title": "LS-JEPA: Learning Long Short-Term Dynamics for Fast Latent Planning",
+      "recommended_on": "2026-12-25",
+      "digest": "2026-12-25.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2612.40732"
+    },
+    {
+      "arxiv_id": "2612.41323",
+      "title": "eCREAM-medCorpus-v1.1, a freely accessible dataset of 9.3 million clinical notes from emergency departments of five Italian hospitals",
+      "recommended_on": "2026-12-25",
+      "digest": "2026-12-25.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2612.41323"
     }
   ]
 }
