@@ -968,6 +968,38 @@
       "digest": "2026-12-25.md",
       "evidence_level": "abstract",
       "url": "https://arxiv.org/abs/2612.41323"
+    },
+    {
+      "arxiv_id": "2612.41423",
+      "title": "At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases",
+      "recommended_on": "2026-12-26",
+      "digest": "2026-12-26.md",
+      "evidence_level": "full_text",
+      "url": "https://arxiv.org/abs/2612.41423"
+    },
+    {
+      "arxiv_id": "2612.41292",
+      "title": "Beyond target-score optimization: safety-gated recursive self-improvement of clinical AI agents",
+      "recommended_on": "2026-12-26",
+      "digest": "2026-12-26.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2612.41292"
+    },
+    {
+      "arxiv_id": "2612.40673",
+      "title": "Reference-based multiple imputation for semicontinuous longitudinal outcomes",
+      "recommended_on": "2026-12-26",
+      "digest": "2026-12-26.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2612.40673"
+    },
+    {
+      "arxiv_id": "2612.40588",
+      "title": "JASPER: Joint Action-State Prediction with Embedding Regularization",
+      "recommended_on": "2026-12-26",
+      "digest": "2026-12-26.md",
+      "evidence_level": "abstract",
+      "url": "https://arxiv.org/abs/2612.40588"
     }
   ]
 }
